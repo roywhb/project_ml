@@ -37,8 +37,9 @@ The first run downloads every match from StatsBomb, which takes a long time. The
 ## Repository content
 | File | Description |
 |------|-------------|
-| `main.ipynb` | All the project code: data loading, cleaning, models, evaluation |
+| `main.ipynb` | All the project code: data loading, cleaning, baseline (sections 1-6), Week 3 models and analysis (sections 7-12) |
 | `requirements.txt` | Python packages |
 | `Week1.pdf` | Week 1 deliverable: project specification |
 | `Week2.pdf` | Week 2 deliverable: data preparation, baseline and first results |
+| `Week3.pdf` | Week 3 deliverable: new features, models, feature selection, comparison with the baseline, error analysis |
 | `data/` | Downloaded data (created by the notebook, not on git) |
